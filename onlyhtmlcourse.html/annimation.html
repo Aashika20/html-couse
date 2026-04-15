@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Practice Website</title>
+
+    <!-- ================= BASIC STYLING + ANIMATIONS ================= -->
+    <style>
+
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        /* ===== HOVER ANIMATION ===== */
+        .box {
+            width: 120px;
+            height: 120px;
+            background: blue;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            background: red;
+            transform: scale(1.1);
+        }
+
+        /* ===== FADE IN ANIMATION ===== */
+        .fade {
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* ===== ROTATE ANIMATION ===== */
+        .rotate {
+            width: 80px;
+            height: 80px;
+            background: green;
+            margin-top: 10px;
+            animation: spin 3s linear infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 class="fade">Welcome to My Practice Website 👋</h1>
+
+    <!-- ================= ANIMATION BOX ================= -->
+    <h2>Hover Animation</h2>
+    <div class="box"></div>
+
+    <!-- ================= ROTATING BOX ================= -->
+    <h2>Rotate Animation</h2>
+    <div class="rotate"></div>
+
+
+    <!-- ================= LINKS SECTION ================= -->
+    <h2>Links</h2>
+
+    <!-- Website link -->
+    <a href="https://google.com" target="_blank">Open Google</a>
+    <br><br>
+
+    <!-- Same folder file -->
+    <a href="about.html">Go to About Page (same folder)</a>
+    <br><br>
+
+    <!-- Inside folder -->
+    <a href="pages/contact.html">Go to Contact Page (folder)</a>
+    <br><br>
+
+    <!-- Back folder -->
+    <a href="../index.html">Back to Home</a>
+
+
+    <!-- ================= IMAGE ================= -->
+    <h2>Image</h2>
+    <img src="images/photo.jpg" width="150" alt="My Image">
+
+
+    <!-- ================= VIDEO LINK ================= -->
+    <h2>Video</h2>
+    <a href="https://youtube.com" target="_blank">Watch Video</a>
+
+
+    <!-- ================= SOCIAL LINKS ================= -->
+    <h2>Social Media</h2>
+
+    <a href="https://facebook.com" target="_blank">Facebook</a> |
+    <a href="https://instagram.com" target="_blank">Instagram</a> |
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+
+
+    <!-- ================= CONTACT LINKS ================= -->
+    <h2>Contact</h2>
+
+    <a href="mailto:youremail@gmail.com">Send Email</a>
+    <br><br>
+    <a href="tel:+9779812345678">Call Me</a>
+
+
+</body>
+
+</html>
