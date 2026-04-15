@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Form</title>
+</head>
+
+<body>
+
+    <h1>Contact Form</h1>
+
+    <!-- ================= FORM START ================= -->
+    <!-- A form is used to collect user input -->
+
+    <form>
+
+        <!-- ===== NAME FIELD ===== -->
+        <!-- Use for user’s full name -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <br><br>
+
+
+        <!-- ===== EMAIL FIELD ===== -->
+        <!-- Use for email input -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+
+        <!-- ===== PASSWORD FIELD ===== -->
+        <!-- Use for hidden text input -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+
+        <!-- ===== PHONE FIELD ===== -->
+        <!-- Use for phone number -->
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone">
+        <br><br>
+
+
+        <!-- ===== DATE FIELD ===== -->
+        <!-- Use for selecting date -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+
+        <!-- ===== RADIO BUTTONS ===== -->
+        <!-- Use when user selects ONE option only -->
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+
+        <!-- ===== CHECKBOX ===== -->
+        <!-- Use when user can select multiple options -->
+        <p>Skills:</p>
+        <input type="checkbox" name="skill1" value="html"> HTML
+        <input type="checkbox" name="skill2" value="css"> CSS
+        <input type="checkbox" name="skill3" value="js"> JavaScript
+        <br><br>
+
+
+        <!-- ===== DROPDOWN MENU ===== -->
+        <!-- Use for selecting from list -->
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="nepal">Nepal</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+        </select>
+        <br><br>
+
+
+        <!-- ===== MESSAGE BOX ===== -->
+        <!-- Use for long text input -->
+        <label for="message">Message:</label>
+        <br>
+        <textarea id="message" name="message" rows="5" cols="30"></textarea>
+        <br><br>
+
+
+        <!-- ===== SUBMIT BUTTON ===== -->
+        <!-- Sends form data -->
+        <input type="submit" value="Submit">
+
+        <!-- RESET BUTTON -->
+        <!-- Clears form -->
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <!-- ================= FORM END ================= -->
+
+</body>
+
+</html>

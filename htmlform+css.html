@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Styled Form</title>
+
+    <!-- ================= CSS START ================= -->
+    <style>
+
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+
+        /* form box */
+        form {
+            width: 300px;
+            background: white;
+            padding: 80px;
+            border-radius: 10px;
+            
+        }
+
+        /* inputs */
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        /* submit button */
+        input[type="submit"] {
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background: darkgreen;
+        }
+
+        /* reset button */
+        input[type="reset"] {
+            background: red;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="reset"]:hover {
+            background: darkred;
+        }
+
+    </style>
+    <!-- ================= CSS END ================= -->
+
+</head>
+
+<body>
+
+    <h1>Contact Form</h1>
+
+    <form>
+
+        <!-- NAME -->
+        <label>Name:</label>
+        <input type="text" name="name">
+
+        <!-- EMAIL -->
+        <label>Email:</label>
+        <input type="email" name="email">
+
+        <!-- PASSWORD -->
+        <label>Password:</label>
+        <input type="password" name="password">
+
+        <!-- PHONE -->
+        <label>Phone:</label>
+        <input type="tel" name="phone">
+
+        <!-- DATE -->
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+
+        <!-- GENDER -->
+        <p>Gender:</p>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <br><br>
+
+        <!-- COUNTRY -->
+        <label>Country:</label>
+        <select>
+            <option>Nepal</option>
+            <option>India</option>
+            <option>USA</option>
+        </select>
+
+        <!-- MESSAGE -->
+        <label>Message:</label>
+        <textarea rows="4"></textarea>
+
+        <!-- BUTTONS -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>
